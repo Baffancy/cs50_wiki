@@ -1,0 +1,9 @@
+# Ignore the virtual environment
+venv/
+
+# Ignore the SQLite database
+db.sqlite3
+
+# Python cache files
+__pycache__/
+*.pyc
